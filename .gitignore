@@ -1,0 +1,61 @@
+# ============================================================
+# CBT-Build Git Ignore
+# ============================================================
+
+# Secrets / environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Runtime database/data
+/data/
+*.pid
+
+# Standalone runtime binaries
+/apache/
+/mariadb/
+/php/
+
+# Generated staging/build directories
+/stage/
+/apache-temp/
+/app-temp/
+/mariadb-temp/
+/stage1-temp/
+
+# Installer output
+/installer/output/
+
+# Installer backups
+*.backup-*
+
+# Downloaded archives
+*.zip
+*.7z
+*.rar
+
+# IDE / editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# PHP dependencies
+**/vendor/
+
+# Old application copies
+/app/cbt_refactored-old/
+
+# Development backup files
+*.before-copy-fix
+*.before-copy-fix-2
+*-before-*.iss
+*-before-*.ps1
+
+
+/installer/create-installer-admin-before-reinstall-fix.php
